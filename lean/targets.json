@@ -9,5 +9,36 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261210-075729-9142-APNBreakingLargeBinaryFlats",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Let $n$ be a positive integer and let $K=\\mathbb{F}_{2^n}$. A map $F\\colon K\\to K$ is almost perfect nonlinear (APN) if, for every $a\\in K\\setminus\\{0\\}$ and every $b\\in K$, the equation $F(x+a)+F(x)=b$ has at most two solutions $x\\in K$.\n\nA $k$-flat is a translate $c+V$ of a $k$-dimensional $\\mathbb{F}_2$-linear subspace $V$ of $K$. A map $F$ is $k$-breaking if, for every $k$-flat $A$, the image set $F(A)$ is not an affine subspace of $K$ over $\\mathbb{F}_2$ of any dimension.\n\nEvery APN map $F\\colon K\\to K$ is $k$-breaking for every integer $k$ satisfying $\\lfloor n/2\\rfloor+1\\le k\\le n-1$.",
+          "title": "APN functions and large affine subspaces (Conjecture 3.1)",
+          "value": "The conjecture asks whether a bound on every derivative fiber forces the images of large binary affine subspaces to lose their affine structure."
+        },
+        "zh": {
+          "statement": "设 $n$ 为正整数，$K=\\mathbb{F}_{2^n}$。若对每个 $a\\in K\\setminus\\{0\\}$ 和每个 $b\\in K$，方程 $F(x+a)+F(x)=b$ 在 $K$ 中至多有两个解，则称映射 $F\\colon K\\to K$ 为几乎完美非线性（APN）函数。\n\n$k$ 维仿射子空间是 $K$ 中某个 $k$ 维 $\\mathbb{F}_2$ 线性子空间 $V$ 的平移 $c+V$。若对每个 $k$ 维仿射子空间 $A$，像集 $F(A)$ 都不是 $K$ 中任何维数的 $\\mathbb{F}_2$ 仿射子空间，则称 $F$ 具有 $k$ 维破坏性（$k$-breaking）。\n\n任意 APN 函数 $F\\colon K\\to K$，对每个满足 $\\lfloor n/2\\rfloor+1\\le k\\le n-1$ 的整数 $k$，都具有 $k$ 维破坏性。",
+          "title": "几乎完美非线性函数与大维数仿射子空间（猜想 3.1）",
+          "value": "该猜想考察对每个导数纤维大小的限制，能否迫使大维数二元仿射子空间的像失去仿射结构。"
+        }
+      },
+      "source": {
+        "authors": [
+          "René Rodríguez-Aldama",
+          "Ajla Šehović",
+          "Enes Pasalic",
+          "Sadmir Kudin"
+        ],
+        "locator": "arXiv:2609.22394v2. §3.1, Conjecture 3.1, printed and PDF p. 10. The conjecture is restated in §5, p. 26.",
+        "path": "README.md",
+        "prior_credit": "The four paper authors state Conjecture 3.1. TrureTuring contributors formalize a refutation at n = 4 and k = 3 in D5.S3.Arith.APNBreakingRefutation.result.",
+        "revision": "c7286c5fc1ed257a922fe07dcec43c9c787401c6",
+        "sha256": "0c3dfdf97f9787805a7e096f181f9603e1ef3788691e517cc820f1b72f40e5ca"
+      },
+      "state": "preparing",
+      "target_digest": "e48039bd672d4bc77d652c142e8b0a38e9c1733db1611c9b28905558dd4a3019"
+    }
+  }
 }
