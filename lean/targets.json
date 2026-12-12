@@ -24,6 +24,30 @@
           "value": "该猜想考察对每个导数纤维大小的限制，能否迫使大维数二元仿射子空间的像失去仿射结构。"
         }
       },
+      "review": {
+        "boundary_cases": "Degrees one and two have no admissible input dimension. Degree three admits dimension two and degree four admits dimension three. Both inequalities are inclusive, and the output test includes singleton images.",
+        "correspondence": {
+          "conclusion": "For every eligible input flat the image set must fail to equal any translate of a binary subspace. The dimension of the possible image flat is unrestricted.",
+          "correspondence": "The field cardinality fixes the degree, the canonical binary scalars act on its additive group, and finite filtering counts derivative fibers. Submodule finrank gives the input dimension and set image gives all attained output values. The conclusion negates the existence of a binary translate equal to that image.",
+          "definitions": "Page five defines APN by differential uniformity two and defines flats over the binary scalar field. Definition 3.1 on page seven defines breaking by the failure of the entire image set to be an affine flat.",
+          "hypotheses": "The ambient field has characteristic two and cardinality determined by its positive binary degree. The only extra constraint on the self-map is APN. The input affine subspace has a binary direction space whose dimension lies in the conjectured interval.",
+          "reviewer": "site-review-tjnVEGH9k_clE6KMb-55g7X5O9dFjrlNSspLKORE32I",
+          "scope": "The target states the original affirmative conjecture for all APN self-maps. The later Trureturing declaration refutes the universal statement with an admissible three-dimensional input in degree four. The corollaries and independent open problems in the paper have separate statements.",
+          "source_statement": "The authors state Conjecture 3.1 in Section 3.1 on page ten and repeat it on page twenty-six. It asserts breaking in every integer dimension from one above half the ambient degree rounded down through one below the ambient degree."
+        },
+        "dependencies": "The target uses Mathlib finite fields, the canonical algebra over the field with two elements, finite filtering, submodules, finrank, and set image. The disproof wrapper imports the later Trureturing declaration.",
+        "domains": "A finite field of characteristic two has at least two elements, so the field cardinality condition forces the degree to be positive. Fields of the same finite cardinality are isomorphic, and interpolation represents every self-map as a polynomial function.",
+        "evidence": {
+          "audit_sha256": "6b6a6bb3a6723e99b953036b427dcee6d0e60f700a968e3d395c69df87905fd1",
+          "owner_pull_request": 1,
+          "proposal_sha256": "de5a634362b67fd6fd7152674ec1873c6306ad251e68af4c57c635d4f8217a62"
+        },
+        "nonvacuity": "The cited refutation gives an APN self-map of the field with sixteen elements and a three-dimensional input subspace. The input satisfies both dimension bounds and its entire image is an affine subspace.",
+        "preparer": "site-publication-3863e6d5387f5158068a1af5cc4213cd2a438f1e",
+        "reviewer": "site-review-tjnVEGH9k_clE6KMb-55g7X5O9dFjrlNSspLKORE32I",
+        "source_sha256": "f27d5b92460579ef4cc199d5ea450afb3691923e700ae59e5d6120e58f1ffa18",
+        "target_digest": "e48039bd672d4bc77d652c142e8b0a38e9c1733db1611c9b28905558dd4a3019"
+      },
       "source": {
         "authors": [
           "René Rodríguez-Aldama",
@@ -37,7 +61,7 @@
         "revision": "3863e6d5387f5158068a1af5cc4213cd2a438f1e",
         "sha256": "f27d5b92460579ef4cc199d5ea450afb3691923e700ae59e5d6120e58f1ffa18"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "e48039bd672d4bc77d652c142e8b0a38e9c1733db1611c9b28905558dd4a3019"
     }
   }
