@@ -1,0 +1,97 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "A field has at least two elements, so the cardinality hypothesis excludes degree zero and agrees with the positive degree in the manuscript.",
+      "clause": "binary-field",
+      "conclusion": "The statement over a field of the prescribed order is equivalent to the statement over the standard model of that field, since field isomorphisms preserve APN, affine subspaces, and dimension.",
+      "definitions": "The field cardinality specifies the usual binary finite field up to isomorphism, and the canonical algebra gives its additive space the required binary scalars.",
+      "dependencies": "The Mathlib field and cardinality interfaces supply the type of a finite field, and the canonical algebra supplies the two-element scalar field.",
+      "hypotheses": "The field, finiteness and characteristic instances provide the mathematical domain. Decidable equality supplies the computation of finite fibers.",
+      "nonvacuity": "Binary fields exist in every positive degree. The fixed refutation uses the field of order sixteen, which satisfies the domain hypothesis.",
+      "quantifiers": "The target takes any finite field of characteristic two, then every natural degree consistent with its cardinality. Each such field has a unique binary degree.",
+      "scope_and_credit": "The ambient domain comes from Section Two and Conjecture 3.1 of the external authors’ paper. The cited refutation works in one field of that domain.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Zero direction is excluded. A value outside the image of a nonzero derivative has an empty fiber and correctly satisfies the bound.",
+      "clause": "apn-fiber-bound",
+      "conclusion": "Every fiber is bounded by two. Characteristic two pairs each solution with its distinct translate by the direction, and a nonzero direction and an attained derivative value exist, so the maximum equals two.",
+      "definitions": "The derivative adds the values at an input and at its translate by the difference. Finite filtering implements the exact fiber cardinality.",
+      "dependencies": "Finite set filtering uses decidable equality on the field, while field addition and characteristic two give the derivative and the pairing argument.",
+      "hypotheses": "The map is from the whole field to itself. The nonzero direction hypothesis applies for every tested value of the derivative.",
+      "nonvacuity": "In any eligible field, choosing a nonzero direction and evaluating the derivative at an input produces a nonempty fiber containing that input and its distinct translate.",
+      "quantifiers": "The APN predicate quantifies over every nonzero input difference and every possible derivative value, then counts all matching inputs in the field.",
+      "scope_and_credit": "The definition follows Section Two on page five. The bound is a hypothesis on the self-map in the external authors’ conjecture.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Zero offset gives the linear submodule itself. An offset inside the submodule gives the same translate as zero.",
+      "clause": "binary-affine-translate",
+      "conclusion": "The membership condition describes every point of the affine translate. Taking the set image collects all and only values attained on that translate.",
+      "definitions": "An element is in the translate precisely when subtracting the offset lies in the direction submodule, which represents the coset in the manuscript.",
+      "dependencies": "Mathlib submodules represent the binary linear direction spaces, and additive subtraction defines membership in the corresponding affine sets.",
+      "hypotheses": "The ambient field carries its canonical binary scalar action. The dimension restriction on the submodule appears as the finrank hypothesis.",
+      "nonvacuity": "The choice of all submodules and all offsets includes the dimension-three linear input in the fixed refutation.",
+      "quantifiers": "Every offset in the ambient field and every binary submodule of the permitted dimension are available as parameters of the input flat.",
+      "scope_and_credit": "The affine definition is grounded in Section Two on page five of the original paper, with the binary direction dimension used in Definition 3.1.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Different offsets can describe the same flat and leave the universal condition equivalent to quantifying directly over affine sets.",
+      "clause": "all-flats-are-broken",
+      "conclusion": "The conjecture asserts that each eligible image fails to be a binary affine flat. One qualifying image that is a flat contradicts the universal assertion.",
+      "definitions": "Lean set image represents the set of output values attained on the input flat. Negating the flat predicate expresses breaking.",
+      "dependencies": "Set image, the affine translate predicate and the dimension of a submodule implement the flat condition using the same binary scalar action.",
+      "hypotheses": "For each APN map with an eligible input dimension, the implication applies to all offsets and binary direction submodules whose finrank equals that dimension.",
+      "nonvacuity": "The field of order sixteen and its exhibited dimension-three affine input provide an instance of the full input-flat quantification.",
+      "quantifiers": "The conclusion is required for every offset and every binary direction submodule of the chosen dimension, covering all input flats.",
+      "scope_and_credit": "Definition 3.1 on page seven gives the universal meaning of breaking used by the authors. Trureturing supplies the separate counterexample.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A singleton equals a translate of the zero submodule, and an image of strictly smaller dimension than the input can still be an affine flat.",
+      "clause": "image-flat-any-dimension",
+      "conclusion": "Whenever an image equals a translate of any binary subspace, that translate witnesses affineness and contradicts the required negation.",
+      "definitions": "Equality with a single translate is exactly the condition for the image set to be affine over the same binary scalar field.",
+      "dependencies": "The output predicate relies on binary submodules, set equality and the same translate definition as used for the input.",
+      "hypotheses": "The input dimension is specified before this test. The existential submodule in the output flat predicate has no prescribed finrank.",
+      "nonvacuity": "The quoted refutation provides an actual output translate, with the same dimension as its input in this particular example.",
+      "quantifiers": "The image flat predicate existentially quantifies over every possible offset and binary submodule. Under negation, all such descriptions are excluded.",
+      "scope_and_credit": "Definition 3.1 and the set of unbroken flats immediately following it on page seven treat the output simply as a flat of the ambient field.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Degrees one and two give empty intervals. For degree four the lower and upper endpoints both equal three.",
+      "clause": "inclusive-dimension-range",
+      "conclusion": "Every dimension in the exact interval of Conjecture 3.1 must have the stated breaking property for every map under the APN hypothesis.",
+      "definitions": "Natural division by two rounds down. The two non-strict inequalities include both endpoints of the source interval.",
+      "dependencies": "The Lean natural number operations give the floor and upper endpoint, and submodule finrank makes their units binary dimensions.",
+      "hypotheses": "The dimension has a positive lower bound, so restricting it to natural numbers retains every admissible integer. For positive degree the natural subtraction agrees with the upper endpoint.",
+      "nonvacuity": "The disproof chooses degree four and dimension three, so its counterexample satisfies both inclusive inequalities.",
+      "quantifiers": "For every ambient degree and admissible self-map, the target quantifies over every natural dimension meeting both numerical bounds.",
+      "scope_and_credit": "The interval comes from the authors’ Conjecture 3.1 on page ten and matches the restatement in Section Five on page twenty-six.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A repeated value of the original map is permitted whenever every derivative in a nonzero direction still satisfies the fiber bound.",
+      "clause": "arbitrary-apn-self-maps",
+      "conclusion": "The same breaking conclusion is imposed on APN maps that have repeated values, as it is on APN permutations.",
+      "definitions": "On a finite field all self-maps are represented by polynomials, hence the function binder covers the polynomial-function usage in the paper.",
+      "dependencies": "The target uses a function type on the finite field and the independently defined APN predicate as its map hypothesis.",
+      "hypotheses": "The APN condition bounds derivative fibers and places no separate injectivity, surjectivity, permutation or degree requirement on the map.",
+      "nonvacuity": "The cited counterexample meets APN while taking the same value at two distinct inputs. The universal self-map binder includes such an example.",
+      "quantifiers": "The function binder includes every self-map and uses the APN predicate to select the maps in the conjecture.",
+      "scope_and_credit": "The external authors say any APN function in Conjecture 3.1. Their separate Open Problem 3 explicitly assumes a permutation.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "de5a634362b67fd6fd7152674ec1873c6306ad251e68af4c57c635d4f8217a62",
+  "repository": "lean4human/L4H-20261210-075729-9142-APNBreakingLargeBinaryFlats",
+  "reviewer_operation": "site-review-tjnVEGH9k_clE6KMb-55g7X5O9dFjrlNSspLKORE32I",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Section Two on page five supplies the binary field, derivative fiber count, and affine-flat definition. Definition 3.1 on page seven tests the entire image for affineness in any dimension and requires breaking of every input flat of the chosen dimension. Conjecture 3.1 on page ten quantifies over any APN self-map and states both inclusive bounds, repeated on page twenty-six. The clauses account for the scalar field and ambient degree, the full derivative hypothesis, the arbitrary self-map, the offset and direction subspace, the dimension bounds, and the negated affine-image condition. The paper authors posed the affirmative assertion. Trureturing contributors supplied the later formal refutation.",
+  "source_digest": "f27d5b92460579ef4cc199d5ea450afb3691923e700ae59e5d6120e58f1ffa18",
+  "target_id": "proposition"
+}
