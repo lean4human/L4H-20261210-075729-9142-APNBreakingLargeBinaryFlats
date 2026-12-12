@@ -33,9 +33,9 @@
         ],
         "locator": "arXiv:2609.22394v2. §3.1, Conjecture 3.1, printed and PDF p. 10. The conjecture is restated in §5, p. 26.",
         "path": "README.md",
-        "prior_credit": "The four paper authors state Conjecture 3.1. TrureTuring contributors formalize a refutation at n = 4 and k = 3 in D5.S3.Arith.APNBreakingRefutation.result.",
-        "revision": "c7286c5fc1ed257a922fe07dcec43c9c787401c6",
-        "sha256": "0c3dfdf97f9787805a7e096f181f9603e1ef3788691e517cc820f1b72f40e5ca"
+        "prior_credit": "The four paper authors state Conjecture 3.1. Trureturing contributors formalized a refutation using a three-dimensional affine subspace of the field with sixteen elements.",
+        "revision": "3863e6d5387f5158068a1af5cc4213cd2a438f1e",
+        "sha256": "f27d5b92460579ef4cc199d5ea450afb3691923e700ae59e5d6120e58f1ffa18"
       },
       "state": "preparing",
       "target_digest": "e48039bd672d4bc77d652c142e8b0a38e9c1733db1611c9b28905558dd4a3019"
